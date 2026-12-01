@@ -1,11 +1,18 @@
 [project]
-name = "python-repo-template"
-version = "0.1.0"
-author = [{name = "Your Name Here", email = "your@email.here"}]
-description = "Your description here"
+name = "fastapi-vue-example"
+version = "1.0.0"
+author = [{name = "Viktor", email = "todosijevicviktor998@gmail.com"}]
+description = "A minimal example of a FastAPI backend serving a Vue.js frontend."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.27.0",
     "mypy>=1.20.0",
     "pre-commit>=4.5.1",
     "pytest>=9.0.2",
